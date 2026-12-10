@@ -1,0 +1,14 @@
+season,nflverse_outdoor_open_REG,in_dataset,iem_eligible,not_iem,not_iem_status,in_dataset_not_in_nflverse_outdoor
+2014,195,195,192,3,ok_meteostat_no_precip:3,0
+2015,196,196,193,3,ok_meteostat_no_precip:3,0
+2016,194,194,190,4,ok_meteostat_no_precip:3;international_no_data:1,0
+2017,197,197,192,5,ok_meteostat_no_precip:5,0
+2018,196,196,193,3,ok_meteostat_no_precip:3,0
+2019,197,197,192,5,ok_meteostat_no_precip:5,0
+2020,165,165,165,0,,0
+2021,193,193,191,2,ok_meteostat:2,0
+2022,187,187,182,5,ok_meteostat:5,0
+2023,191,191,186,5,ok_meteostat:4;indoor:1,0
+2024,178,178,173,5,ok_meteostat:5,0
+2025,180,180,175,5,ok_meteostat:4;indoor:1,0
+2026,186,123,118,5,international_no_data:5,0
